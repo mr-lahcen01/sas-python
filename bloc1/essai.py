@@ -1,38 +1,38 @@
-# prenom = "lahcen"
-# age = 22
-# print("my name is {} and my age is {}".format(prenom,age))
-# prenom = "Lahcen"
-# age = 23
-# print("my name is {} and my age is {}".format(prenom,age))
+prenom = "lahcen"
+age = 22
+print("my name is {} and my age is {}".format(prenom,age))
+prenom = "Lahcen"
+age = 23
+print("my name is {} and my age is {}".format(prenom,age))
 
-# #=================
+#=================
 
-# print("7" + "3") 
-# print(int("7") + int("3"))  
-# print(float("12.5") + 1)     #==> 13.5
+print("7" + "3") 
+print(int("7") + int("3"))  
+print(float("12.5") + 1)     #==> 13.5
 
-# #=================
+#=================
 
-# age = int(input("Ton âge : "))
-# print(age + 1)
+age = int(input("Ton âge : "))
+print(age + 1)
 
-# #=================
+#=================
 
-# import math 
-# a = 17
-# b = 5
-# c = 16
-# print("division reelle:", a / b)
-# print("division entiere :", a // b)
-# print("reste de division :", a % b)
-# print("puissance 2 de b est: ", b ** 2)
-# print("racine carre de c est :", math.sqrt(c))
+import math 
+a = 17
+b = 5
+c = 16
+print("division reelle:", a / b)
+print("division entiere :", a // b)
+print("reste de division :", a % b)
+print("puissance 2 de b est: ", b ** 2)
+print("racine carre de c est :", math.sqrt(c))
 
-# #=================
+#=================
 
-# prix = 12.5
-# print(f"Prix : {prix:.2f} DH")
-# #=================
+prix = 12.5
+print(f"Prix : {prix:.2f} DH")
+#=================
 
 #++++++++++++
 #Exercice
