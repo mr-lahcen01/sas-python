@@ -1,5 +1,5 @@
+n = int(input("N :"))
 somme = 0
-n = int(input("enterez un nombre n :"))
 i = 0
 while i <= n:
     somme = somme + i
